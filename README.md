@@ -1,13 +1,9 @@
 # Arcane Squad: Gate Rush
 
-[![Télécharger APK](https://img.shields.io/badge/Télécharger-APK%20v2.2.0-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ArisuCode/arcane-squad/releases/download/v2.2.0/Arcane-Squad-v2.2.0.apk)
-[![Releases](https://img.shields.io/badge/Notes%20de%20version-v2.2.0-d4a017?style=for-the-badge)](https://github.com/ArisuCode/arcane-squad/releases/latest)
+[![Télécharger APK](https://img.shields.io/badge/Télécharger-APK%20v2.3.0-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ArisuCode/arcane-squad/releases/download/v2.3.0/Arcane-Squad-v2.3.0.apk)
+[![Releases](https://img.shields.io/badge/Notes%20de%20version-v2.3.0-d4a017?style=for-the-badge)](https://github.com/ArisuCode/arcane-squad/releases/latest)
 [![Français](https://img.shields.io/badge/FR-Français-6c5ce7?style=for-the-badge)](#français)
 [![English](https://img.shields.io/badge/EN-English-4834d4?style=for-the-badge)](#english)
-
-
-
-**[Français](#français)** | **[English](#english)** 
 
 ---
 
@@ -17,41 +13,42 @@
 
 ### Téléchargement (Android)
 
-- **Dernière version (v2.2.0) :** [Télécharger Arcane-Squad-v2.2.0.apk](https://github.com/ArisuCode/arcane-squad/releases/download/v2.2.0/Arcane-Squad-v2.2.0.apk)
+- **Dernière version (v2.3.0) :** [Télécharger Arcane-Squad-v2.3.0.apk](https://github.com/ArisuCode/arcane-squad/releases/download/v2.3.0/Arcane-Squad-v2.3.0.apk)
 - **Toutes les releases :** [Voir les releases](https://github.com/ArisuCode/arcane-squad/releases/latest)
 
 **Installation rapide**
-1. Télécharge le fichier `Arcane-Squad-v2.2.0.apk` sur ton téléphone Android.
+1. Télécharge le fichier `Arcane-Squad-v2.3.0.apk` sur ton téléphone Android.
 2. Ouvre le fichier et autorise l'installation depuis des sources inconnues si Android le demande.
-3. La mise à jour depuis une ancienne version (ex. `v1.0` ou `v2.1.0`) conserve automatiquement ta sauvegarde.
+3. La mise à jour depuis une ancienne version conserve automatiquement ta sauvegarde.
 
 ### Fonctionnalités principales
 
-- **Système des 3 Decks :** crée et sauvegarde jusqu'à 3 compositions personnalisées (`1 Commandant + 2 Troupes`) directement depuis l'onglet Héros.
-- **7 Troupes jouables avec fusions (T1 à T4) :**
-  - *Base :* **Archer Elfe**, **Mage Arcanique**.
-  - *Nouveautés v2.2.0 :* **Cryomancien** (givre & contrôle), **Lancier Runique** (perforation en ligne), **Alchimiste** (flaques d'acide & affaiblissement), **Exorciste** (purification rapide & anti-élites) et **Assassin d'Éclipse** (dagues en éventail & exécution de boss).
-- **Commandants & Synergies :** débloque et améliore des Commandants aux passifs uniques et active des synergies de duo sur le pont.
-- **3 Modes de jeu :** **Campagne** (3 Mondes avec portails d'avant-boss et grands boss à patterns), **Faille Éternelle** et **Défi du Jour**.
-- **Atelier, Reliques & Grimoire :** forge tes améliorations permanentes, équipe des Reliques (Anneau, Bannière, Grimoire) et complète tes maîtrises dans le Grimoire.
-- **Clés Arcaniques & Bilingue FR/EN :** boucle quotidienne de Clés (déblocages, relance de bénédictions de départ, Seconde Chance progressive) et changement de langue **Français / Anglais** instantané.
+- **Système des 3 Decks & Switch rapide :** crée jusqu'à 3 compositions (`1 Commandant + 2 Troupes`) et passe d'un deck à l'autre en un clic directement depuis le HUD.
+- **7 Troupes jouables avec évolutions visuelles (T1 à T3/T4) :** **Archer Elfe**, **Mage Arcanique**, **Cryomancien**, **Lancier Runique**, **Alchimiste**, **Exorciste** et **Assassin d'Éclipse** — chacune dotée de 3 paliers visuels distincts, de ses projectiles/VFX et de ses synergies.
+- **Commandants & Prestige :** débloque et améliore tes Commandants jusqu'au niveau 10, dont les deux Commandants Prestige **L'Astromancienne** (Puits de Gravité) et **Le Nécromancien** (Légion Spectrale & Pacte d'Outre-Tombe).
+- **Atelier, Reliques & 4 Boucliers :** forge tes améliorations permanentes, équipe des Reliques et choisis ton modèle de **Bouclier** (**Égide Arcanique**, **Rempart d'Épines**, **Barrière de Givre**, **Égide Solaire**) avec son aura circulaire dédiée et son passif appliqué à tous tes `+Shield` en combat.
+- **3 Modes de jeu & Grimoire :** **Campagne** (3 Mondes avec finales portails et boss à patterns), **Faille Éternelle**, **Défi du Jour** et un **Grimoire** complet.
+- **Clés Arcaniques & Bilingue FR/EN :** boucle quotidienne de Clés et changement de langue **Français / Anglais** instantané.
 
 ### Nouveautés
 
-#### v2.2.0 — Decks & Nouvelles Troupes
-- Ajout du **Système des 3 Decks** personnalisables dans l'onglet Héros (`DECK I / II / III`, sous-onglets `Commandants` & `Troupes`).
-- Intégration de **5 nouvelles Troupes** (Cryomancien, Lancier Runique, Alchimiste, Exorciste, Assassin d'Éclipse), chacune avec ses propres sprites, projectiles/VFX peints, paliers de fusion et synergies.
-- Refonte des finales portails **2-2** et **3-2** : PV renforcés, vraies vagues en grappes, paliers d'éruption à 66 % et 33 % avec bouclier runique et surcharge du portail survivant en 3-2.
-- Persistance anti-exploit du tirage de bénédictions de début de run dans tous les modes.
-- Lisibilité complète des cartes de troupes et Commandants verrouillés.
+#### v2.3.0 — Commandants Prestige, Boucliers & Évolutions T2/T3
+- **Évolutions visuelles T2 & T3** ajoutées pour les 5 nouvelles troupes en combat et dans le Grimoire (`10` nouveaux sprites).
+- **Switch rapide de Deck dans le HUD :** sélecteur cyclique compact (`DECK I / II / III`) avec aperçu visuel du Commandant et des 2 troupes actives.
+- **2 nouveaux Commandants Prestige (Clés) :** **L'Astromancienne** (*Puits de Gravité*, ralentit même les patterns de boss + bonus dégâts) et **Le Nécromancien** (*Légion Spectrale* avec Squelettes alliés + *Pacte d'Outre-Tombe* : résurrection automatique 1× par run avec 3 s d'invulnérabilité).
+- **Système de 4 Boucliers dans l'Atelier :** **Égide Arcanique**, **Rempart d'Épines**, **Barrière de Givre** et **Égide Solaire** (*Jugement Solaire* & Supernova à la rupture), chacun avec son **aura circulaire dédiée** qui s'adapte dynamiquement à la taille de l'escouade.
+- **Équilibrage Cryomancien :** immunité des boss au gel/ralentissement, compensée par le debuff *Engelure* (`+10 %` dégâts subis).
+
+#### v2.2.0 — Decks & 5 Nouvelles Troupes
+- Ajout du **Système des 3 Decks** personnalisables dans l'onglet Héros.
+- Intégration de **5 nouvelles Troupes** (Cryomancien, Lancier Runique, Alchimiste, Exorciste, Assassin d'Éclipse).
+- Refonte des finales portails **2-2** et **3-2** et persistance anti-exploit des bénédictions de départ.
 
 #### v2.1.0 — Bilingue FR/EN & Économie des Clés
-- Support complet **Français / Anglais** dans toute l'interface, les combats et le Grimoire.
-- Boucle quotidienne de Clés Arcaniques, Seconde Chance progressive et relance des bénédictions de départ à 1 Clé.
-- Ajustements UI mobiles (marges internes des reliques, cartes Commandants et modales de boss).
+- Support complet **Français / Anglais**, boucle quotidienne de Clés Arcaniques, Seconde Chance progressive et relance des bénédictions.
 
 #### v2.0.0 — Refonte Cozy Dark Fantasy
-- Refonte visuelle intégrale de l'interface, des sprites, des reliques et du Grimoire.
+- Refonte visuelle intégrale de l'interface, des sprites, des Reliques et du Grimoire.
 
 ---
 
@@ -61,43 +58,43 @@
 
 ### Download (Android)
 
-- **Latest Release (v2.2.0):** [Download Arcane-Squad-v2.2.0.apk](https://github.com/ArisuCode/arcane-squad/releases/download/v2.2.0/Arcane-Squad-v2.2.0.apk)
+- **Latest Release (v2.3.0):** [Download Arcane-Squad-v2.3.0.apk](https://github.com/ArisuCode/arcane-squad/releases/download/v2.3.0/Arcane-Squad-v2.3.0.apk)
 - **All Releases:** [View Releases](https://github.com/ArisuCode/arcane-squad/releases/latest)
 
 **Quick Install**
-1. Download `Arcane-Squad-v2.2.0.apk` on your Android device.
+1. Download `Arcane-Squad-v2.3.0.apk` on your Android device.
 2. Open the file and allow installation from unknown sources if prompted.
-3. Updating from an older version (e.g., `v1.0` or `v2.1.0`) keeps your existing save data intact.
+3. Updating from an older version keeps your existing save data intact.
 
 ### Key Features
 
-- **3-Deck System:** Build and save up to 3 custom squad loadouts (`1 Commander + 2 Troops`) from the Heroes tab.
-- **7 Playable Troops (T1–T4 Merges):**
-  - *Starter:* **Elf Archer**, **Arcane Mage**.
-  - *New in v2.2.0:* **Cryomancer** (frost & crowd control), **Rune Lancer** (line-piercing javelins), **Alchemist** (corrosive acid puddles & vulnerability), **Exorcist** (rapid red-gate purification & anti-elite bolts), and **Eclipse Assassin** (shadow dagger fan & low-HP boss execution).
-- **Commanders & Synergies:** Unlock and level up Commanders with unique passives and trigger duo synergies on the bridge.
-- **3 Game Modes:** **Campaign** (3 Worlds with mini-boss portal finales and patterned bosses), **Endless Rift**, and **Daily Challenge**.
-- **Workshop, Relics & Grimoire:** Upgrade permanent stats, equip Relics (Ring, Banner, Grimoire), and track masteries in the Grimoire.
-- **Arcane Keys & Bilingual UI:** Daily Keys loop (unlocks, starting blessing rerolls, progressive Second Chance) with instant **English / French** language switching.
+- **3-Deck System & Quick Switch:** Build up to 3 custom loadouts (`1 Commander + 2 Troops`) and cycle through them in one tap directly from the top HUD.
+- **7 Playable Troops with Visual Evolutions (T1–T3/T4):** **Elf Archer**, **Arcane Mage**, **Cryomancer**, **Rune Lancer**, **Alchemist**, **Exorcist**, and **Eclipse Assassin** — each with 3 distinct visual evolution tiers, custom projectiles/VFX, and duo synergies.
+- **Commanders & Prestige Roster:** Unlock and level up Commanders to Lv. 10, including the Prestige Commanders **The Astromancer** (Gravity Well) and **The Necromancer** (Spectral Legion & Undying Pact).
+- **Workshop, Relics & 4 Shields:** Forge permanent upgrades, equip Relics, and choose your **Shield** model (**Arcane Aegis**, **Thorned Bulwark**, **Frost Barrier**, **Solar Aegis**) with its dedicated rotating aura and passive applied to all `+Shield` units in battle.
+- **3 Game Modes & Grimoire:** **Campaign** (3 Worlds with portal finales and patterned bosses), **Endless Rift**, **Daily Challenge**, and a full **Grimoire**.
+- **Arcane Keys & Bilingual UI:** Daily Keys economy with instant **French / English** language switching.
 
 ### Changelog
 
-#### v2.2.0 — Decks & New Troops
-- Added the **3-Deck System** in the Heroes tab (`DECK I / II / III`, `Commanders` & `Troops` sub-tabs).
-- Added **5 new Troops** (Cryomancer, Rune Lancer, Alchemist, Exorcist, Eclipse Assassin) with dedicated painted sprites, projectiles/VFX, merge bonuses, and synergies.
-- Reworked **2-2** and **3-2** portal finales: boosted HP, multi-enemy wave clusters, 66% / 33% eruption phases with runic shields, and surviving portal overload in 3-2.
-- Added anti-exploit persistence for initial blessing draws across all modes.
-- Full readability for locked Commanders and Troops.
+#### v2.3.0 — Prestige Commanders, Shields & T2/T3 Evolutions
+- Added **T2 & T3 visual evolutions** for all 5 newer troops in combat and in the Grimoire (`10` new sprites).
+- **Quick Deck Switch in HUD:** Compact cyclic selector (`DECK I / II / III`) displaying the active Commander and both Troops.
+- **2 new Prestige Commanders (Keys):** **The Astromancer** (*Gravity Well*, slows boss patterns + squad damage boost) and **The Necromancer** (*Spectral Legion* summoning allied Skeletons + *Undying Pact* auto-revive once per run with 3s boss-grade invulnerability).
+- **4 Equippable Shields in Workshop:** **Arcane Aegis**, **Thorned Bulwark**, **Frost Barrier**, and **Solar Aegis** (*Solar Judgment* & Supernova on break), each with a **dedicated circular aura** dynamically scaling to your squad size.
+- **Cryomancer Rebalance:** Bosses are now immune to freeze/slow, compensated by the *Frostbite* debuff (`+10%` damage taken).
+
+#### v2.2.0 — Decks & 5 New Troops
+- Added the **3-Deck System** in the Heroes tab.
+- Added **5 new Troops** (Cryomancer, Rune Lancer, Alchemist, Exorcist, Eclipse Assassin).
+- Reworked **2-2** and **3-2** portal finales and added anti-exploit persistence for initial blessing draws.
 
 #### v2.1.0 — Bilingual EN/FR & Arcane Keys Economy
-- Full **English / French** localization across UI, combat, and Grimoire.
-- Daily Arcane Keys loop, progressive Second Chance, and 1-Key starting blessing reroll.
-- Mobile UI spacing and layout polish (Relics, Commander cards, and boss modals).
+- Full **English / French** localization, daily Arcane Keys loop, progressive Second Chance, and starting blessing rerolls.
 
 #### v2.0.0 — Cozy Dark Fantasy Overhaul
 - Complete visual redesign of the UI, sprites, Relics, and Grimoire.
 
 ---
-
 
 *Developed by **Arisu** ([ArisuCode](https://github.com/ArisuCode)).*
