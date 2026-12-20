@@ -1,8 +1,10 @@
 # Arcane Squad: Gate Rush
 
-[![Version](https://img.shields.io/badge/version-2.2.0-d4a017?style=for-the-badge)](https://github.com/ArisuCode/arcane-squad/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-APK-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ArisuCode/arcane-squad/releases/download/v2.2.0/Arcane-Squad-v2.2.0.apk)
-[![Languages](https://img.shields.io/badge/Languages-FR%20%7C%20EN-6c5ce7?style=for-the-badge)](#english)
+[![Télécharger APK](https://img.shields.io/badge/Télécharger-APK%20v2.2.0-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ArisuCode/arcane-squad/releases/download/v2.2.0/Arcane-Squad-v2.2.0.apk)
+[![Releases](https://img.shields.io/badge/Notes%20de%20version-v2.2.0-d4a017?style=for-the-badge)](https://github.com/ArisuCode/arcane-squad/releases/latest)
+[![Français](https://img.shields.io/badge/FR-Français-6c5ce7?style=for-the-badge)](#français)
+[![English](https://img.shields.io/badge/EN-English-4834d4?style=for-the-badge)](#english)
+
 
 
 **[Français](#français)** | **[English](#english)** 
