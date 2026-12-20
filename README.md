@@ -1,89 +1,100 @@
 # Arcane Squad: Gate Rush
 
-**Jeu d'action mobile vertical (Bridge-Shooter / Roguelite Dark Fantasy) développé avec Phaser 3 & Capacitor Android.**  
-*Vertical mobile dark fantasy bridge-shooter & roguelite built with Phaser 3 & Capacitor Android.*
+![Version](https://img.shields.io/badge/version-2.2.0-d4a017?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Android-APK-3ddc84?style=for-the-badge&logo=android&logoColor=white)
+![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20FR-6c5ce7?style=for-the-badge)
 
-[![Download APK](https://img.shields.io/badge/Android-T%C3%A9l%C3%A9charger%20APK%20(v2.0.0)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ArisuCode/arcane-squad/releases/latest)
-![Phaser 3](https://img.shields.io/badge/Phaser-3-4B0082?style=for-the-badge)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-Android-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
-
-**[🇫🇷 Version Française](#-version-française)** • **[🇬🇧 English Version](#-english-version)**
+**[Français](#français)** | **[English](#english)** 
 
 ---
 
-## 🇫🇷 Version Française
+## Français
 
-### Présentation
-**Arcane Squad: Gate Rush** est un jeu mobile d'action tactique dark fantasy dans lequel vous commandez une escouade de héros à travers des portails magiques pour multiplier vos troupes, purifier les malus en plein combat, déclencher des fusions d'unités et affronter des boss multi-phases.
-
-### Nouveautés de la v2.0.0
-* **Refonte visuelle complète « Cozy Dark Fantasy » :** toute l'interface (accueil, Atelier, Commandants, Grimoire, Bénédictions et modales) abandonne les cadres plats pour un habillage peint à la main en pierre sombre, fer forgé, bronze riveté et lueurs runiques subtiles.
-* **Nouvel accueil repensé :** hiérarchie claire autour de l'îlot de stage avec accès direct à `JOUER`, `MODES` et à la barre sobre des `SCEAUX ACTIFS`.
-* **Effets visuels & finitions :** nouvelle aura arcanique animée à l'ouverture des coffres de reliques, retours tactiles unifiés et grammaire claire entre boutons actifs, états inactifs et plaques d'information.
-* **Grimoire & équilibrage :** suivi unifié des Maîtrises et Clés Arcaniques sur tous les onglets, équilibrage des vagues/portails (Mondes 1 et 2) et suppression du malus passif de la Pyromancienne.
-
-### Fonctionnalités principales
-* **Campagne sur 3 Mondes & Mécaniques de terrain :** progression structurée avec boss multi-phases, paliers de PV, **Zones de Chaleur** (Monde 2) et **Zones d'Éclipse** ralentissant l'escouade tout en accélérant les ennemis (Monde 3).
-* **4 Commandants spécialisés (Niv. 1 → 10) :**
-  * **Le Capitaine :** économie d'or globale et formation équilibrée.
-  * **La Pyromancienne :** Mage de départ + brûlures et résistance aux zones de feu/lave.
-  * **Le Chronomancien :** résistance aux Zones d'Éclipse et aura permanente de cadence de tir.
-  * **L'Arpenteur des Failles :** purification accélérée des portails rouges, dégâts accrus aux boss et bonus d'or en Mode Faille.
-* **Portails tactiques, Fusions & Reliques :** purification des portails rouges en temps réel, portails destructibles, fusion automatique d'unités, Reliques lootables sur les boss (Commun à Légendaire) et coffres à système de pitié.
-* **Endgame — Faille Éternelle, Sceaux Maudits & Défi du Jour :** cycles infinis à difficulté progressive, modificateurs risque/récompense activables à la carte et défis quotidiens.
-* **Atelier, Synergies & Grimoire :** 6 améliorations permanentes (dégâts, cadence, effectif, armure, critique, frénésie arcanique), bénédictions roguelite en run, synergies d'armes et Grimoire complet avec paliers de Maîtrise.
-* **Expérience mobile native :** HUD dark fantasy texturé respectant la safe-area Android, rendu haute résolution et retours haptiques.
+**Arcane Squad: Gate Rush** est un jeu mobile d'action-stratégie arcade dans un univers **Cozy Dark Fantasy**. Compose tes propres decks d'escouade, traverse les portails multiplicateurs, fusionne tes unités en plein combat et survis aux vagues de boss.
 
 ### Téléchargement (Android)
-1. Rendez-vous dans la section **[Releases](https://github.com/ArisuCode/arcane-squad/releases/latest)**.
-2. Téléchargez **`Arcane-Squad-v2.0.0.apk`** sur votre téléphone Android.
-3. Autorisez l'installation d'applications de sources inconnues si demandé et lancez l'installation.
 
-### Stack technique & Architecture
-* **Moteur de jeu :** Phaser 3 (WebGL, rendu haute densité mobile, NineSlice UI, scènes `Boot`, `Menu`, `Game`, `Blessing`, `Codex`)
-* **Bundler & Architecture modulaire :** Vite, JavaScript ES6+ (`SquadManager`, `PortalGate`, `WaveDirector`, `BossController`, `FinaleController`, `CommandersData`, `RelicSystem`, `HeatSystem`, `SynergySystem`, `ObjectPools`, `SaveManager`)
-* **Packaging Mobile :** Capacitor Android + plugin Haptics, compilation Gradle
+- **Dernière version (v2.2.0) :** [Télécharger Arcane-Squad-v2.2.0.apk](https://github.com/ArisuCode/arcane-squad/releases/download/v2.2.0/Arcane-Squad-v2.2.0.apk)
+- **Toutes les releases :** [Voir les releases](https://github.com/ArisuCode/arcane-squad/releases/latest)
 
-> **Code source :** Le code source complet est conservé en dépôt privé. Il est disponible sur demande (ou en démonstration directe) dans le cadre d'un entretien technique.
+**Installation rapide**
+1. Télécharge le fichier `Arcane-Squad-v2.2.0.apk` sur ton téléphone Android.
+2. Ouvre le fichier et autorise l'installation depuis des sources inconnues si Android le demande.
+3. La mise à jour depuis une ancienne version (ex. `v1.0` ou `v2.1.0`) conserve automatiquement ta sauvegarde.
+
+### Fonctionnalités principales
+
+- **Système des 3 Decks :** crée et sauvegarde jusqu'à 3 compositions personnalisées (`1 Commandant + 2 Troupes`) directement depuis l'onglet Héros.
+- **7 Troupes jouables avec fusions (T1 à T4) :**
+  - *Base :* **Archer Elfe**, **Mage Arcanique**.
+  - *Nouveautés v2.2.0 :* **Cryomancien** (givre & contrôle), **Lancier Runique** (perforation en ligne), **Alchimiste** (flaques d'acide & affaiblissement), **Exorciste** (purification rapide & anti-élites) et **Assassin d'Éclipse** (dagues en éventail & exécution de boss).
+- **Commandants & Synergies :** débloque et améliore des Commandants aux passifs uniques et active des synergies de duo sur le pont.
+- **3 Modes de jeu :** **Campagne** (3 Mondes avec portails d'avant-boss et grands boss à patterns), **Faille Éternelle** et **Défi du Jour**.
+- **Atelier, Reliques & Grimoire :** forge tes améliorations permanentes, équipe des Reliques (Anneau, Bannière, Grimoire) et complète tes maîtrises dans le Grimoire.
+- **Clés Arcaniques & Bilingue FR/EN :** boucle quotidienne de Clés (déblocages, relance de bénédictions de départ, Seconde Chance progressive) et changement de langue **Français / Anglais** instantané.
+
+### Nouveautés
+
+#### v2.2.0 — Decks & Nouvelles Troupes
+- Ajout du **Système des 3 Decks** personnalisables dans l'onglet Héros (`DECK I / II / III`, sous-onglets `Commandants` & `Troupes`).
+- Intégration de **5 nouvelles Troupes** (Cryomancien, Lancier Runique, Alchimiste, Exorciste, Assassin d'Éclipse), chacune avec ses propres sprites, projectiles/VFX peints, paliers de fusion et synergies.
+- Refonte des finales portails **2-2** et **3-2** : PV renforcés, vraies vagues en grappes, paliers d'éruption à 66 % et 33 % avec bouclier runique et surcharge du portail survivant en 3-2.
+- Persistance anti-exploit du tirage de bénédictions de début de run dans tous les modes.
+- Lisibilité complète des cartes de troupes et Commandants verrouillés.
+
+#### v2.1.0 — Bilingue FR/EN & Économie des Clés
+- Support complet **Français / Anglais** dans toute l'interface, les combats et le Grimoire.
+- Boucle quotidienne de Clés Arcaniques, Seconde Chance progressive et relance des bénédictions de départ à 1 Clé.
+- Ajustements UI mobiles (marges internes des reliques, cartes Commandants et modales de boss).
+
+#### v2.0.0 — Refonte Cozy Dark Fantasy
+- Refonte visuelle intégrale de l'interface, des sprites, des reliques et du Grimoire.
 
 ---
 
-## 🇬🇧 English Version
+## English
 
-### Overview
-**Arcane Squad: Gate Rush** is a vertical mobile dark fantasy action roguelite & bridge-shooter where you lead a squad of heroes through magical gates, purify cursed red gates mid-fight, trigger unit fusions, customize builds with commanders and relics, and battle multi-phase bosses.
-
-### What's New in v2.0.0
-* **Complete "Cozy Dark Fantasy" UI Overhaul:** every screen (Home, Workshop, Commanders, Grimoire, Blessings, and modals) transitions to hand-painted dark stone, forged iron, riveted bronze, and subtle runic accents.
-* **Redesigned Lobby Layout:** cleaner visual hierarchy around the floating stage island with quick access to `PLAY`, `MODES`, and a restrained `ACTIVE SEALS` bar.
-* **VFX & Polish:** hand-painted animated arcane aura for relic chest openings, consistent tactile feedback, and clear visual distinction between active buttons, inactive states, and info plaques.
-* **Grimoire & Balancing:** unified Mastery and Arcane Key tracking across all tabs, wave/portal balance tuning (Worlds 1 & 2), and removal of the Pyromancer's passive penalty.
-
-### Key Features
-* **3-World Campaign & Environmental Hazards:** structured difficulty curve with multi-phase bosses, HP thresholds, **Heat Zones** (World 2), and **Eclipse Zones** that slow your squad's movement and fire rate while accelerating enemies (World 3).
-* **4 Specialized Commanders (Lv. 1 → 10):**
-  * **The Captain:** global gold multiplier and balanced squad formation.
-  * **The Pyromancer:** starting Mage + burn damage and fire/lava zone resistance.
-  * **The Chronomancer:** Eclipse Zone resistance and permanent squad fire-rate aura.
-  * **The Rift Walker:** accelerated red gate purification, bonus boss damage, and extra gold in Endless Rift.
-* **Tactical Gates, Unit Fusion & Relics:** real-time red gate purification, destructible gates, automatic squad merging, boss-dropped relics (Common to Legendary), and pity-protected relic chests.
-* **Endgame — Endless Rift, Cursed Seals & Daily Challenge:** infinitely scaling cycles, toggleable risk/reward seal modifiers, and daily challenge runs.
-* **Workshop, Synergies & Grimoire:** 6 permanent upgrades (damage, fire rate, starting squad, shield armor, crit chance, arcane frenzy), in-run roguelite blessings, weapon synergies, and a full Grimoire with Mastery tiers.
-* **Native Mobile Polish:** textured dark fantasy UI with Android safe-area support, high-DPI rendering, and haptic feedback.
+**Arcane Squad: Gate Rush** is a **Cozy Dark Fantasy** arcade action-strategy game for Android. Build custom squad decks, dash through multiplier gates, merge units mid-battle, and survive escalating boss waves.
 
 ### Download (Android)
-1. Open the **[Releases](https://github.com/ArisuCode/arcane-squad/releases/latest)** page.
-2. Download **`Arcane-Squad-v2.0.0.apk`** on your Android device.
-3. Allow installation from unknown sources when prompted and install the APK.
 
-### Tech Stack & Architecture
-* **Game Engine:** Phaser 3 (WebGL, high-DPI mobile rendering, NineSlice UI, multi-scene architecture: `Boot`, `Menu`, `Game`, `Blessing`, `Codex`)
-* **Build & Core Logic:** Vite, modular ES6+ JavaScript (`SquadManager`, `PortalGate`, `WaveDirector`, `BossController`, `FinaleController`, `CommandersData`, `RelicSystem`, `HeatSystem`, `SynergySystem`, `ObjectPools`, `SaveManager`)
-* **Mobile Packaging:** Capacitor Android + Haptics plugin, Gradle build pipeline
+- **Latest Release (v2.2.0):** [Download Arcane-Squad-v2.2.0.apk](https://github.com/ArisuCode/arcane-squad/releases/download/v2.2.0/Arcane-Squad-v2.2.0.apk)
+- **All Releases:** [View Releases](https://github.com/ArisuCode/arcane-squad/releases/latest)
 
-> **Source Code:** The full source repository is kept private. Access or a live walkthrough can be provided upon request during technical interviews.
+**Quick Install**
+1. Download `Arcane-Squad-v2.2.0.apk` on your Android device.
+2. Open the file and allow installation from unknown sources if prompted.
+3. Updating from an older version (e.g., `v1.0` or `v2.1.0`) keeps your existing save data intact.
+
+### Key Features
+
+- **3-Deck System:** Build and save up to 3 custom squad loadouts (`1 Commander + 2 Troops`) from the Heroes tab.
+- **7 Playable Troops (T1–T4 Merges):**
+  - *Starter:* **Elf Archer**, **Arcane Mage**.
+  - *New in v2.2.0:* **Cryomancer** (frost & crowd control), **Rune Lancer** (line-piercing javelins), **Alchemist** (corrosive acid puddles & vulnerability), **Exorcist** (rapid red-gate purification & anti-elite bolts), and **Eclipse Assassin** (shadow dagger fan & low-HP boss execution).
+- **Commanders & Synergies:** Unlock and level up Commanders with unique passives and trigger duo synergies on the bridge.
+- **3 Game Modes:** **Campaign** (3 Worlds with mini-boss portal finales and patterned bosses), **Endless Rift**, and **Daily Challenge**.
+- **Workshop, Relics & Grimoire:** Upgrade permanent stats, equip Relics (Ring, Banner, Grimoire), and track masteries in the Grimoire.
+- **Arcane Keys & Bilingual UI:** Daily Keys loop (unlocks, starting blessing rerolls, progressive Second Chance) with instant **English / French** language switching.
+
+### Changelog
+
+#### v2.2.0 — Decks & New Troops
+- Added the **3-Deck System** in the Heroes tab (`DECK I / II / III`, `Commanders` & `Troops` sub-tabs).
+- Added **5 new Troops** (Cryomancer, Rune Lancer, Alchemist, Exorcist, Eclipse Assassin) with dedicated painted sprites, projectiles/VFX, merge bonuses, and synergies.
+- Reworked **2-2** and **3-2** portal finales: boosted HP, multi-enemy wave clusters, 66% / 33% eruption phases with runic shields, and surviving portal overload in 3-2.
+- Added anti-exploit persistence for initial blessing draws across all modes.
+- Full readability for locked Commanders and Troops.
+
+#### v2.1.0 — Bilingual EN/FR & Arcane Keys Economy
+- Full **English / French** localization across UI, combat, and Grimoire.
+- Daily Arcane Keys loop, progressive Second Chance, and 1-Key starting blessing reroll.
+- Mobile UI spacing and layout polish (Relics, Commander cards, and boss modals).
+
+#### v2.0.0 — Cozy Dark Fantasy Overhaul
+- Complete visual redesign of the UI, sprites, Relics, and Grimoire.
 
 ---
 
-Créé par **Arisu** ([ArisuCode](https://github.com/ArisuCode))
+
+*Developed by **Arisu** ([ArisuCode](https://github.com/ArisuCode)).*
